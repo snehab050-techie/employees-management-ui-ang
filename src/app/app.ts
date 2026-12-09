@@ -1,6 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Employee } from './employee';
+import { Department } from './Department';
 
 @Component({
   imports: [RouterOutlet],
@@ -28,4 +29,7 @@ export class App {
 
   // creating a new employee from Employee class
   employee1 = new Employee(101, 'John', 'john@gmail.com', 67000, 'IT');
+
+  // creating a new dept object from Department class
+  dept1 = new Department(305, 'Finance', 'Bangalore', 67);
 }
