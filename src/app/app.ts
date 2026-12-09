@@ -3,6 +3,7 @@ import { RouterOutlet } from '@angular/router';
 import { Employee } from './employee';
 import { Department } from './Department';
 import { Employees } from './models/employees';
+import { Departments } from './models/Departments';
 
 @Component({
   imports: [RouterOutlet],
@@ -49,4 +50,40 @@ export class App {
     { id: 102, empName: 'Mark', email: 'mark@gmail.com', salary: 89000, department: 'IT' },
     { id: 103, empName: 'Alis', email: 'alis@gmail.com', salary: 89000, department: 'IT' },
   ];
+
+  //creating dept object using Departments interface
+  deptObj1: Departments = {
+    departmentId: 305,
+    departmentName: 'IT',
+    location: 'Kerala',
+    employeeCount: 90,
+    managerName: 'Alis',
+  };
+
+  deptObj2: Departments = {
+    departmentId: 306,
+    departmentName: 'HR',
+    location: 'Pune',
+    employeeCount: 45,
+  };
+
+  // creating an array of Departments object
+  arrOfDeptObj: Departments[] = [
+    {
+      departmentId: 305,
+      departmentName: 'IT',
+      location: 'Kerala',
+      employeeCount: 90,
+      managerName: 'Alis',
+    },
+    {
+      departmentId: 306,
+      departmentName: 'HR',
+      location: 'Pune',
+      employeeCount: 45,
+    },
+  ];
+
+  // can reuse created objects
+  arrOfDeptObjsReuse: Departments[] = [this.deptObj1, this.deptObj2];
 }
