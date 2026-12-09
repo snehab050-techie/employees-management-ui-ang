@@ -1,5 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Employee } from './employee';
 
 @Component({
   imports: [RouterOutlet],
@@ -24,4 +25,7 @@ export class App {
     age: 54,
     isActive: true,
   };
+
+  // creating a new employee from Employee class
+  employee1 = new Employee(101, 'John', 'john@gmail.com', 67000, 'IT');
 }
