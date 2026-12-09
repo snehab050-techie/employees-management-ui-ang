@@ -1,4 +1,4 @@
-export interface Employee {
+export interface Employees {
   id: number;
   empName: string;
   email: string;
