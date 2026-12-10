@@ -4,9 +4,10 @@ import { Employee } from './employee';
 import { Department } from './Department';
 import { Employees } from './models/employees';
 import { Departments } from './models/Departments';
+import { EmployeeList } from './employees/employee-list/employee-list';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, EmployeeList],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
