@@ -100,10 +100,18 @@
     <br /><br />
     <!-- Moodern directives in angular -->
 
+    <!-- alternative for *ngIf -->
     @if (isEmpActive) {
       <p>Employee is active</p>
     } @else {
       <p>Employee is not active</p>
+    }
+
+    <!-- Alternative for *ngFor -->
+    @for (emp of empArr; track emp.id) {
+      <p>Employee Name: {{ employeeName }}</p>
+      <p>Emp age: {{ age }}</p>
+      <p>Activeness: {{ isEmpActive }}</p>
     }
   </body>
 </html>
