@@ -6,9 +6,10 @@ import { Employees } from './models/employees';
 import { Departments } from './models/Departments';
 import { EmployeeList } from './employees/employee-list/employee-list';
 import { FormsModule } from '@angular/forms';
+import { CommonModule } from '@angular/common';
 
 @Component({
-  imports: [RouterOutlet, EmployeeList, FormsModule],
+  imports: [RouterOutlet, EmployeeList, FormsModule, CommonModule],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
@@ -20,6 +21,8 @@ export class App {
   employeeName: string = 'John Doe';
   age: number = 54;
   isActive: boolean = false;
+
+  isEmployeeActive: boolean = true;
 
   //array - used to store multiple values
   employeeNames: string[] = ['John Doe', 'Jane Smith', 'Alice Johnson'];
