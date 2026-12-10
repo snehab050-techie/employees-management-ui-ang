@@ -5,9 +5,10 @@ import { Department } from './Department';
 import { Employees } from './models/employees';
 import { Departments } from './models/Departments';
 import { EmployeeList } from './employees/employee-list/employee-list';
+import { FormsModule } from '@angular/forms';
 
 @Component({
-  imports: [RouterOutlet, EmployeeList],
+  imports: [RouterOutlet, EmployeeList, FormsModule],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

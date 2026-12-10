@@ -61,5 +61,10 @@
     <br />
     <!-- Event Binding -->
     <button (click)="showMessage()">Click Me</button>
+
+    <br /><br />
+    <h4>Update Employee Name</h4>
+    <input type="text" [(ngModel)]="employeeName" />
+    <p>Updated emp name : {{ employeeName }}</p>
   </body>
 </html>
