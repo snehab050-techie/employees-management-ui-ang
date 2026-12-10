@@ -18,7 +18,7 @@ export class App {
   // variables in TypeScript
   employeeName: string = 'John Doe';
   age: number = 54;
-  isActive: boolean = true;
+  isActive: boolean = false;
 
   //array - used to store multiple values
   employeeNames: string[] = ['John Doe', 'Jane Smith', 'Alice Johnson'];
