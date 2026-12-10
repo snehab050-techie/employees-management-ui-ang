@@ -96,4 +96,7 @@ export class App {
   showMessage() {
     alert('You clicked button!');
   }
+
+  // created below variable for ngClass - attribute directive test
+  isEmpActive: boolean = true;
 }

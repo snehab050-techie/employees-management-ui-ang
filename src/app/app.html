@@ -83,5 +83,16 @@
       <p>Employee Id: {{ emp.id }}</p>
       <p>Employee Name: {{ emp.empName }}</p>
     </div>
+
+    <!-- Attribute Directives in Angular -->
+    <!-- ngClass -->
+    <div [ngClass]="isEmpActive ? 'active' : 'inActive'">
+      <p>Employee Name: {{ employeeName }}</p>
+      <p>Emp age: {{ age }}</p>
+      <p>Activeness: {{ isEmpActive }}</p>
+    </div>
+
+    <!-- ngStyle - Attribute directive - used to apply styles without creating seperate class files -->
+    <p [ngStyle]="{ color: isEmpActive ? 'green' : 'red' }">Employee Status</p>
   </body>
 </html>
