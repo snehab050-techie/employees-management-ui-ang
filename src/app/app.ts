@@ -87,4 +87,9 @@ export class App {
 
   // can reuse created objects
   arrOfDeptObjsReuse: Departments[] = [this.deptObj1, this.deptObj2];
+
+  // creating a method for event binding in Angular
+  showMessage() {
+    alert('You clicked button!');
+  }
 }
