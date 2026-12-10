@@ -1,2 +1,27 @@
-<h2>Employee List</h2>
-<p>Child component employee-list works!</p>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Employee List</h2>
+    <p>Child component employee-list works!</p>
+
+    <br />
+    <br />
+
+    <!-- Displaying employee service data -->
+    @for (emp of employyesArr; track emp.id) {
+      <div>
+        <p>Employee Id: {{ emp.id }}</p>
+        <p>Employee Name: {{ emp.empName }}</p>
+        <p>Employee Email: {{ emp.email }}</p>
+        <p>Employee salary: {{ emp.salary }}</p>
+        <p>Employee department: {{ emp.department }}</p>
+        <hr />
+      </div>
+    }
+  </body>
+</html>

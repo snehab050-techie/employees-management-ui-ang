@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { EmployeeService } from '../../services/employee-service';
+import { Employees } from '../../models/employees';
 
 @Component({
   imports: [],
@@ -6,4 +8,7 @@ import { Component } from '@angular/core';
   styleUrl: './employee-list.css',
   templateUrl: './employee-list.html',
 })
-export class EmployeeList {}
+export class EmployeeList {
+  private empService = inject(EmployeeService);
+  employyesArr: Employees[] = this.empService.getEmployees();
+}
