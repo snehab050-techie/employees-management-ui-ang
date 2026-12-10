@@ -1,15 +1,15 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterLink, RouterOutlet } from '@angular/router';
 import { Employee } from './employee';
 import { Department } from './Department';
 import { Employees } from './models/employees';
 import { Departments } from './models/Departments';
-import { EmployeeList } from './employees/employee-list/employee-list';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
+import { EmployeeList } from './employees/employee-list/employee-list';
 
 @Component({
-  imports: [RouterOutlet, EmployeeList, FormsModule, CommonModule],
+  imports: [RouterLink, RouterOutlet, FormsModule, CommonModule, EmployeeList],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
