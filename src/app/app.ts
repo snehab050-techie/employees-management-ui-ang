@@ -98,5 +98,5 @@ export class App {
   }
 
   // created below variable for ngClass - attribute directive test
-  isEmpActive: boolean = true;
+  isEmpActive: boolean = false;
 }

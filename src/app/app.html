@@ -82,6 +82,8 @@
     <div *ngFor="let emp of empArr">
       <p>Employee Id: {{ emp.id }}</p>
       <p>Employee Name: {{ emp.empName }}</p>
+      <p>Employee Salary: {{ emp.salary }}</p>
+      <hr />
     </div>
 
     <!-- Attribute Directives in Angular -->
@@ -94,5 +96,14 @@
 
     <!-- ngStyle - Attribute directive - used to apply styles without creating seperate class files -->
     <p [ngStyle]="{ color: isEmpActive ? 'green' : 'red' }">Employee Status</p>
+
+    <br /><br />
+    <!-- Moodern directives in angular -->
+
+    @if (isEmpActive) {
+      <p>Employee is active</p>
+    } @else {
+      <p>Employee is not active</p>
+    }
   </body>
 </html>
