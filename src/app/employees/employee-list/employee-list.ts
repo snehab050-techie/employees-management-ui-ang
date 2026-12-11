@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
 import { EmployeeService } from '../../services/employee-service';
 import { Employees } from '../../models/employees';
 import { ReactiveFormsModule } from '@angular/forms';
@@ -10,9 +10,22 @@ import { FormControl, FormGroup, Validators } from '@angular/forms';
   styleUrl: './employee-list.css',
   templateUrl: './employee-list.html',
 })
-export class EmployeeList {
+export class EmployeeList implements OnInit {
   private empService = inject(EmployeeService);
-  employyesArr: Employees[] = this.empService.getEmployees();
+  // employyesArr: Employees[] = this.empService.getEmployees();
+
+  employees: Employees[] = [];
+
+  ngOnInit(): void {
+    this.empService.getEmployees().subscribe({
+      next: (data) => {
+        this.employees = data;
+      },
+      error: (err) => {
+        console.error('Error fetching employees', err);
+      },
+    });
+  }
 
   // creating a Reactive Form- to add an employee
   employeeForm = new FormGroup({
