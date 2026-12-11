@@ -23,5 +23,33 @@
         <hr />
       </div>
     }
+
+    <!-- Connecting the created Form in ts file to html -->
+    <h2>Add Employee</h2>
+
+    <Form [formGroup]="employeeForm" (ngSubmit)="onSubmit()">
+      <label>Employee Name</label>
+      <input type="text" formControlName="empName" />
+
+      @if (employeeForm.controls.empName.invalid && employeeForm.controls.empName.touched) {
+        <p>Name is required.</p>
+      }
+
+      <label>Email</label>
+      <input type="email" formControlName="email" />
+
+      @if (employeeForm.controls.email.invalid && employeeForm.controls.email.touched) {
+        <p>Please enter a valid email.</p>
+      }
+
+      <label>Salary</label>
+      <input type="number" formControlName="salary" />
+
+      @if (employeeForm.controls.salary.invalid && employeeForm.controls.salary.touched) {
+        <p>Salary must be greater than zero.</p>
+      }
+
+      <button type="submit" [disabled]="employeeForm.invalid">Add Employee</button>
+    </Form>
   </body>
 </html>
